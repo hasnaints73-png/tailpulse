@@ -2,7 +2,7 @@ name: Hourly Solana Launchpad Snapshot Collector
 
 on:
   schedule:
-    - cron: "0 * * * *" # Runs every hour 24/7 for free on GitHub Actions
+    - cron: "17 * * * *" # Off-peak minute every hour 24/7 for reliable GitHub Actions scheduling
   workflow_dispatch:
 
 permissions:
