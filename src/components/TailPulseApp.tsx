@@ -151,6 +151,45 @@ export function TailPulseApp({
     }
   }, [survival, refreshAll]);
 
+  const empiricalFindings = useMemo(() => {
+    if (!snapshots) return null;
+    const pools = Object.values(snapshots.trackedPools || {});
+    if (pools.length === 0) return null;
+    const startMs = Date.parse(snapshots.startedAt);
+    const endMs = Date.parse(snapshots.lastCapturedAt);
+    const days =
+      Number.isFinite(startMs) && Number.isFinite(endMs)
+        ? Math.max(1, Math.round((endMs - startMs) / 86_400_000))
+        : 1;
+    const ruggedCount = pools.filter(
+      (p) => p.latestReserveUsd < 5000 || (p.trajectoryStatus || "").toLowerCase().includes("rugged")
+    ).length;
+    const surviving25kCount = pools.filter((p) => p.latestReserveUsd >= 25_000).length;
+    const timeline = snapshots.snapshotsTimeline || [];
+    const avgSurvival25k =
+      timeline.length > 0
+        ? timeline.reduce((acc, row) => acc + row.survivalRate25k, 0) / timeline.length
+        : (surviving25kCount / pools.length) * 100;
+
+    return {
+      days,
+      snapshotCount: snapshots.snapshotCount,
+      totalTracked: pools.length,
+      ruggedCount,
+      ruggedPct: (ruggedCount / pools.length) * 100,
+      surviving25kCount,
+      avgSurvival25k,
+      startedLabel: new Date(snapshots.startedAt).toLocaleDateString("en-US", {
+        month: "short",
+        day: "numeric",
+      }),
+      latestLabel: new Date(snapshots.lastCapturedAt).toLocaleDateString("en-US", {
+        month: "short",
+        day: "numeric",
+      }),
+    };
+  }, [snapshots]);
+
   const filteredPools = useMemo<PoolRecord[]>(() => {
     if (!survival) return [];
     const q = searchQuery.trim().toLowerCase();
@@ -275,6 +314,46 @@ export function TailPulseApp({
           <div className="rounded-xl border border-rose-500/30 bg-rose-500/10 p-4 text-xs text-rose-200">
             {error}
           </div>
+        )}
+
+        {/* Longitudinal Empirical Findings Headline Banner */}
+        {empiricalFindings && (
+          <section className="rounded-2xl border border-emerald-500/30 bg-gradient-to-r from-[#09181D] via-[#0B1422] to-[#0B101B] p-4 sm:p-5 shadow-lg shadow-emerald-950/30">
+            <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
+              <div className="space-y-1">
+                <div className="inline-flex items-center gap-2 rounded-full border border-emerald-400/30 bg-emerald-500/10 px-2.5 py-0.5 font-mono text-[10px] font-bold uppercase tracking-wider text-emerald-300">
+                  <Radio className="h-3 w-3 animate-pulse" />
+                  Live {empiricalFindings.days}-Day Automated Dataset ({empiricalFindings.startedLabel} – {empiricalFindings.latestLabel}) · {empiricalFindings.snapshotCount} GitHub Actions Snapshots
+                </div>
+                <h2 className="text-sm sm:text-base font-bold text-white leading-snug">
+                  Empirical Finding Across{" "}
+                  <span className="text-emerald-300 font-mono">
+                    {empiricalFindings.totalTracked.toLocaleString("en-US")} Real Solana Pools
+                  </span>
+                  : Only{" "}
+                  <span className="text-amber-300 font-mono">
+                    {empiricalFindings.avgSurvival25k.toFixed(1)}%
+                  </span>{" "}
+                  sustain ≥$25K liquidity while{" "}
+                  <span className="text-rose-300 font-mono">
+                    {empiricalFindings.ruggedPct.toFixed(1)}%
+                  </span>{" "}
+                  drop below $5K (rugged/abandoned).
+                </h2>
+                <p className="text-[11px] text-slate-400">
+                  Collected autonomously every hour via CoinGecko Analyst Pro &amp; stored open-source in{" "}
+                  <code className="text-slate-200">data/survival-history.json</code> — verifiable, non-synthetic longitudinal Solana launchpad data.
+                </p>
+              </div>
+              <button
+                type="button"
+                onClick={() => setActiveTab("forensics")}
+                className="shrink-0 inline-flex items-center gap-1.5 self-start lg:self-center rounded-xl bg-emerald-400 px-3.5 py-2 text-xs font-extrabold text-slate-950 hover:bg-emerald-300 transition"
+              >
+                Inspect Full {empiricalFindings.days}-Day Study <ArrowUpRight className="h-3.5 w-3.5" />
+              </button>
+            </div>
+          </section>
         )}
 
         {/* Executive KPI Strip */}
