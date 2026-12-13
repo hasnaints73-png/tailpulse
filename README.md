@@ -19,8 +19,8 @@ TailPulse turns CoinGecko's live Solana on-chain pool feeds and sector indices i
    - Self-updating `<iframe>` widgets in **Obsidian Dark** and **Substack Light** themes so writers and researchers can embed live Solana survival indices and pool cards in 1 click.
 5. **Wash-Trade vs. Organic Volume Forensic Engine (`src/lib/forensics.ts`)**
    - Audits live on-chain trade tapes (`/trades`) per Solana pool to measure unique-wallet ratio, Top-3 wallet volume share, Herfindahl-Hirschman Index (HHI), and CoinGecko `is_anomalous` flags — outputting an **Estimated Organic 24h Volume** side-by-side against reported volume.
-6. **10-Day Automated Longitudinal Launchpad Tracker (`scripts/collect-snapshot.mjs` + `.github/workflows/collect-snapshots.yml`)**
-   - Hourly GitHub Actions cron collector logs timestamped liquidity and price snapshots into `data/survival-history.json` across the entire Dec 5–15 hackathon window to measure real multi-day pool expansion vs. rug/drain trajectories.
+6. **9-Day+ Automated Longitudinal Launchpad Tracker & Empirical Findings Observatory (`scripts/collect-snapshot.mjs` + `.github/workflows/collect-snapshots.yml`)**
+   - Hourly GitHub Actions cron collector logs timestamped liquidity and price snapshots into `data/survival-history.json` across the Dec 4–15 hackathon window (`20+` automated snapshots tracking **`707+` unique real Solana pools**), powering a live **Empirical Findings Observatory Banner** that reports real measured ≥\$25K survival vs. `<\$5K` rug/abandonment rates.
 7. **Publication PNG Infographic Exporter & Open CSV/JSON Dataset (`src/components/InfographicExporter.tsx`)**
    - 1-click download of a crisp 1200×675 X/Substack PNG infographic card plus raw CSV and longitudinal JSON dataset downloads.
 8. **One-Click Data Story & X Thread Studio**
