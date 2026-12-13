@@ -12,15 +12,40 @@ import {
   SurvivalStudyPayload,
 } from "./types";
 import { inspectSolanaMint } from "./solana";
+import { isValidSolanaAddress } from "./security";
 
 type Tier = "demo" | "pro";
 
 interface CacheEntry<T> {
   value: T;
   expiresAt: number;
+  staleUntil: number;
 }
 
+const MAX_CACHE_ENTRIES = 250;
+const MAX_STALE_MS = 300_000;
 const memCache = new Map<string, CacheEntry<unknown>>();
+
+function setBoundedCache<T>(key: string, value: T, ttlMs: number) {
+  if (key.length > 256) return;
+  const now = Date.now();
+  if (memCache.has(key)) memCache.delete(key);
+  if (memCache.size >= MAX_CACHE_ENTRIES) {
+    for (const [k, v] of memCache) {
+      if (v.staleUntil <= now) memCache.delete(k);
+      if (memCache.size < MAX_CACHE_ENTRIES * 0.8) break;
+    }
+    if (memCache.size >= MAX_CACHE_ENTRIES) {
+      const oldest = memCache.keys().next().value;
+      if (oldest) memCache.delete(oldest);
+    }
+  }
+  memCache.set(key, {
+    value,
+    expiresAt: now + ttlMs,
+    staleUntil: now + ttlMs + MAX_STALE_MS,
+  });
+}
 
 function getApiConfig(): { tier: Tier; baseUrl: string; headers: Record<string, string> } {
   const key = process.env.COINGECKO_API_KEY?.trim() || "";
@@ -39,7 +64,7 @@ async function cgFetch<T>(path: string, ttlMs = 90_000): Promise<T> {
   const { tier, baseUrl, headers } = getApiConfig();
   const cacheKey = `${tier}:${path}`;
   const now = Date.now();
-  const hit = memCache.get(cacheKey);
+  const hit = cacheKey.length <= 256 ? memCache.get(cacheKey) : undefined;
   if (hit && hit.expiresAt > now) {
     return hit.value as T;
   }
@@ -48,20 +73,20 @@ async function cgFetch<T>(path: string, ttlMs = 90_000): Promise<T> {
     const res = await fetch(`${baseUrl}${path}`, {
       headers,
       cache: "no-store",
+      redirect: "error",
       signal: AbortSignal.timeout(12_000),
     });
 
     if (!res.ok) {
-      if (hit) return hit.value as T;
-      const body = await res.text();
-      throw new Error(`CoinGecko ${res.status} on ${path}: ${body.slice(0, 180)}`);
+      if (hit && hit.staleUntil > now) return hit.value as T;
+      throw new Error(`Upstream market data request failed (HTTP ${res.status})`);
     }
 
     const json = (await res.json()) as T;
-    memCache.set(cacheKey, { value: json, expiresAt: now + ttlMs });
+    setBoundedCache(cacheKey, json, ttlMs);
     return json;
   } catch (err) {
-    if (hit) return hit.value as T;
+    if (hit && hit.staleUntil > now) return hit.value as T;
     throw err;
   }
 }
@@ -618,17 +643,21 @@ interface RawTradesResponse {
 export async function getPoolDeepDive(poolAddress: string): Promise<PoolDeepDivePayload> {
   const { tier } = getApiConfig();
   const cleanAddr = poolAddress.replace(/^solana_/, "").trim();
+  if (!isValidSolanaAddress(cleanAddr)) {
+    throw new Error("Invalid Solana pool address");
+  }
+  const encodedAddr = encodeURIComponent(cleanAddr);
 
   const [poolResp, ohlcvResp, tradesResp] = await Promise.all([
     cgFetch<RawSinglePoolResponse>(
-      `/onchain/networks/solana/pools/${cleanAddr}?include=base_token,quote_token,dex`,
+      `/onchain/networks/solana/pools/${encodedAddr}?include=base_token,quote_token,dex`,
       60_000
     ),
     cgFetch<RawOhlcvResponse>(
-      `/onchain/networks/solana/pools/${cleanAddr}/ohlcv/hour?aggregate=1&limit=48`,
+      `/onchain/networks/solana/pools/${encodedAddr}/ohlcv/hour?aggregate=1&limit=48`,
       90_000
     ).catch(() => ({ data: { attributes: { ohlcv_list: [] } } })),
-    cgFetch<RawTradesResponse>(`/onchain/networks/solana/pools/${cleanAddr}/trades`, 60_000).catch(
+    cgFetch<RawTradesResponse>(`/onchain/networks/solana/pools/${encodedAddr}/trades`, 60_000).catch(
       () => ({ data: [] })
     ),
   ]);

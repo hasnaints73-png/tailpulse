@@ -47,6 +47,9 @@ export interface LongitudinalStore {
 
 const DATA_DIR = path.join(process.cwd(), "data");
 const STORE_PATH = path.join(DATA_DIR, "survival-history.json");
+const MIN_UNAUTH_CAPTURE_INTERVAL_MS = 15 * 60_000;
+const MAX_TRACKED_POOLS = 2000;
+let snapshotWriteLock: Promise<unknown> = Promise.resolve();
 
 async function ensureDir() {
   await fs.mkdir(DATA_DIR, { recursive: true });
@@ -77,31 +80,32 @@ export async function captureLongitudinalSnapshot(
   existingPools?: PoolRecord[],
   force = false
 ): Promise<LongitudinalStore> {
-  const study = existingPools ? null : await getSurvivalStudy();
-  const pools = existingPools || study!.pools;
-  const nowIso = new Date().toISOString();
+  const run = async (): Promise<LongitudinalStore> => {
+    let store = await readLongitudinalStore();
 
-  let store = await readLongitudinalStore();
+    // Avoid duplicate or unauthenticated rapid captures unless authorized force=true
+    if (
+      store &&
+      !force &&
+      Date.now() - new Date(store.lastCapturedAt).getTime() < MIN_UNAUTH_CAPTURE_INTERVAL_MS
+    ) {
+      return store;
+    }
 
-  // Avoid duplicate captures within 60 seconds unless forced
-  if (
-    store &&
-    !force &&
-    Date.now() - new Date(store.lastCapturedAt).getTime() < 60_000
-  ) {
-    return store;
-  }
+    const study = existingPools ? null : await getSurvivalStudy();
+    const pools = existingPools || study!.pools;
+    const nowIso = new Date().toISOString();
 
-  if (!store) {
-    store = {
-      version: 1,
-      startedAt: nowIso,
-      lastCapturedAt: nowIso,
-      snapshotCount: 0,
-      snapshotsTimeline: [],
-      trackedPools: {},
-    };
-  }
+    if (!store) {
+      store = {
+        version: 1,
+        startedAt: nowIso,
+        lastCapturedAt: nowIso,
+        snapshotCount: 0,
+        snapshotsTimeline: [],
+        trackedPools: {},
+      };
+    }
 
   for (const p of pools) {
     const point: SnapshotPoint = {
@@ -175,12 +179,34 @@ export async function captureLongitudinalSnapshot(
     },
   ].slice(-240);
 
-  try {
-    await ensureDir();
-    await fs.writeFile(STORE_PATH, JSON.stringify(store, null, 2), "utf-8");
-  } catch {
-    // On read-only serverless filesystems (e.g. Vercel runtime), return in-memory updated store cleanly
-  }
+    const keys = Object.keys(store.trackedPools);
+    if (keys.length > MAX_TRACKED_POOLS) {
+      const sortedKeys = keys.sort(
+        (a, b) =>
+          new Date(store!.trackedPools[a].lastSeenAt).getTime() -
+          new Date(store!.trackedPools[b].lastSeenAt).getTime()
+      );
+      for (const k of sortedKeys.slice(0, keys.length - MAX_TRACKED_POOLS)) {
+        delete store.trackedPools[k];
+      }
+    }
 
-  return store;
+    try {
+      await ensureDir();
+      const tmpPath = `${STORE_PATH}.${process.pid}.${Date.now()}.tmp`;
+      await fs.writeFile(tmpPath, JSON.stringify(store, null, 2), "utf-8");
+      await fs.rename(tmpPath, STORE_PATH);
+    } catch {
+      // On read-only serverless filesystems (e.g. Vercel runtime), return in-memory updated store cleanly
+    }
+
+    return store;
+  };
+
+  const next = snapshotWriteLock.then(run, run);
+  snapshotWriteLock = next.then(
+    () => undefined,
+    () => undefined
+  );
+  return next;
 }

@@ -215,6 +215,14 @@ export function InfographicExporter({
     a.click();
   }
 
+  function escapeCsvText(raw: string): string {
+    const escaped = raw.replace(/"/g, '""');
+    if (/^[\s]*[=+\-@\t\r]/.test(escaped)) {
+      return `"'${escaped}"`;
+    }
+    return `"${escaped}"`;
+  }
+
   function downloadCsv() {
     const headers = [
       "address",
@@ -234,8 +242,8 @@ export function InfographicExporter({
     const rows = survival.pools.map((p) =>
       [
         p.address,
-        `"${p.name.replace(/"/g, '""')}"`,
-        `"${p.dexName.replace(/"/g, '""')}"`,
+        escapeCsvText(p.name),
+        escapeCsvText(p.dexName),
         p.cohort,
         p.ageHours ?? "",
         p.priceUsd,

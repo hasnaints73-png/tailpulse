@@ -1,7 +1,9 @@
 import { SolanaOnchainAudit } from "./types";
+import { isValidSolanaAddress } from "./security";
 
 const DEFAULT_RPC = "https://api.mainnet-beta.solana.com";
 const TOKEN_2022_PROGRAM = "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb";
+const MAX_RPC_CACHE = 250;
 
 interface RpcAccountInfoResponse {
   result?: {
@@ -28,9 +30,10 @@ interface RpcAccountInfoResponse {
 const rpcCache = new Map<string, { data: SolanaOnchainAudit; expiresAt: number }>();
 
 export async function inspectSolanaMint(mintAddress: string): Promise<SolanaOnchainAudit | null> {
-  if (!mintAddress || mintAddress.length < 32) return null;
+  const cleanMint = mintAddress?.trim() || "";
+  if (!isValidSolanaAddress(cleanMint)) return null;
 
-  const cached = rpcCache.get(mintAddress);
+  const cached = rpcCache.get(cleanMint);
   if (cached && cached.expiresAt > Date.now()) {
     return cached.data;
   }
@@ -45,7 +48,7 @@ export async function inspectSolanaMint(mintAddress: string): Promise<SolanaOnch
         jsonrpc: "2.0",
         id: 1,
         method: "getAccountInfo",
-        params: [mintAddress, { encoding: "jsonParsed" }],
+        params: [cleanMint, { encoding: "jsonParsed" }],
       }),
       signal: AbortSignal.timeout(7000),
     });
@@ -81,7 +84,7 @@ export async function inspectSolanaMint(mintAddress: string): Promise<SolanaOnch
     }
 
     const audit: SolanaOnchainAudit = {
-      mintAddress,
+      mintAddress: cleanMint,
       rpcEndpoint: rpcEndpoint.includes("mainnet-beta.solana.com")
         ? "Solana Mainnet-Beta RPC"
         : "Custom Solana Mainnet RPC",
@@ -97,7 +100,19 @@ export async function inspectSolanaMint(mintAddress: string): Promise<SolanaOnch
       checkedAt: new Date().toISOString(),
     };
 
-    rpcCache.set(mintAddress, { data: audit, expiresAt: Date.now() + 180_000 });
+    if (rpcCache.has(cleanMint)) rpcCache.delete(cleanMint);
+    if (rpcCache.size >= MAX_RPC_CACHE) {
+      const now = Date.now();
+      for (const [k, v] of rpcCache) {
+        if (v.expiresAt <= now) rpcCache.delete(k);
+        if (rpcCache.size < MAX_RPC_CACHE * 0.8) break;
+      }
+      if (rpcCache.size >= MAX_RPC_CACHE) {
+        const oldest = rpcCache.keys().next().value;
+        if (oldest) rpcCache.delete(oldest);
+      }
+    }
+    rpcCache.set(cleanMint, { data: audit, expiresAt: Date.now() + 180_000 });
     return audit;
   } catch {
     return null;

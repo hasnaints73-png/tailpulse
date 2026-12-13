@@ -1,27 +1,43 @@
-import { NextResponse } from "next/server";
+import { NextRequest, NextResponse } from "next/server";
 import { captureLongitudinalSnapshot, readLongitudinalStore } from "@/lib/snapshots";
+import { checkRateLimit, hasValidSnapshotWriteToken } from "@/lib/security";
 
 export const dynamic = "force-dynamic";
 
-export async function GET() {
+export async function GET(req: NextRequest) {
+  const rl = checkRateLimit(req, "snapshots-get", 40, 60_000);
+  if (!rl.allowed) {
+    return NextResponse.json(
+      { error: "Rate limit exceeded." },
+      { status: 429, headers: { "Retry-After": String(rl.retryAfterSec) } }
+    );
+  }
+
   try {
     let store = await readLongitudinalStore();
     if (!store) {
-      store = await captureLongitudinalSnapshot();
+      store = await captureLongitudinalSnapshot(undefined, false);
     }
     return NextResponse.json(store);
-  } catch (err) {
-    const message = err instanceof Error ? err.message : "Failed to read longitudinal snapshots";
-    return NextResponse.json({ error: message }, { status: 500 });
+  } catch {
+    return NextResponse.json({ error: "Failed to read longitudinal snapshots" }, { status: 500 });
   }
 }
 
-export async function POST() {
+export async function POST(req: NextRequest) {
+  const rl = checkRateLimit(req, "snapshots-post", 3, 60_000);
+  if (!rl.allowed) {
+    return NextResponse.json(
+      { error: "Snapshot refresh rate limit exceeded." },
+      { status: 429, headers: { "Retry-After": String(rl.retryAfterSec) } }
+    );
+  }
+
   try {
-    const store = await captureLongitudinalSnapshot(undefined, true);
+    const authorizedForce = hasValidSnapshotWriteToken(req);
+    const store = await captureLongitudinalSnapshot(undefined, authorizedForce);
     return NextResponse.json(store);
-  } catch (err) {
-    const message = err instanceof Error ? err.message : "Failed to capture snapshot";
-    return NextResponse.json({ error: message }, { status: 500 });
+  } catch {
+    return NextResponse.json({ error: "Failed to capture snapshot" }, { status: 500 });
   }
 }
