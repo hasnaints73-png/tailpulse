@@ -165,11 +165,7 @@ export function TailPulseApp({
       (p) => p.latestReserveUsd < 5000 || (p.trajectoryStatus || "").toLowerCase().includes("rugged")
     ).length;
     const surviving25kCount = pools.filter((p) => p.latestReserveUsd >= 25_000).length;
-    const timeline = snapshots.snapshotsTimeline || [];
-    const avgSurvival25k =
-      timeline.length > 0
-        ? timeline.reduce((acc, row) => acc + row.survivalRate25k, 0) / timeline.length
-        : (surviving25kCount / pools.length) * 100;
+    const surviving25kPct = (surviving25kCount / pools.length) * 100;
 
     return {
       days,
@@ -178,7 +174,7 @@ export function TailPulseApp({
       ruggedCount,
       ruggedPct: (ruggedCount / pools.length) * 100,
       surviving25kCount,
-      avgSurvival25k,
+      avgSurvival25k: surviving25kPct,
       startedLabel: new Date(snapshots.startedAt).toLocaleDateString("en-US", {
         month: "short",
         day: "numeric",

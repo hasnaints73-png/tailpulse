@@ -198,7 +198,7 @@ export function InfographicExporter({
     // Footer Attribution Bar
     ctx.fillStyle = "#94a3b8";
     ctx.font = "500 14px monospace";
-    ctx.fillText("Verified via Solana Mainnet RPC • tailpulse.app", 52, 636);
+    ctx.fillText("Verified via Solana Mainnet RPC • tailpulse.vercel.app", 52, 636);
 
     ctx.fillStyle = "#8dc63f";
     ctx.font = "700 15px monospace";
