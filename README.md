@@ -2,6 +2,12 @@
 
 **Built for [Long Tail: a CoinGecko API Hackathon on Solana](https://superteam.fun/earn/hackathon/long-tail) — Track 2: Analytics, Data & Media.**
 
+- **Live Observatory:** https://tailpulse.vercel.app/
+- **Live Embeddable Widget (`/embed/survival`):** https://tailpulse.vercel.app/embed/survival
+- **Automated 10-Day Dataset (`data/survival-history.json`):** `22+` hourly snapshots tracking **`782+` real Solana launchpad pools** (collected 24/7 via GitHub Actions)
+- **Data Attribution:** Powered by [CoinGecko API](https://www.coingecko.com/en/api) (Analyst Pro) + Solana Mainnet RPC
+- **Security:** Cloudflare `security-audit` hardened (strict Base58 upstream path validation, serialized atomic snapshot writes, bounded LRU caches, CSV formula-injection escaping)
+
 TailPulse turns CoinGecko's live Solana on-chain pool feeds and sector indices into interactive data journalism: a real-time **Solana Launchpad Liquidity Survival Study**, a **Narrative Rotation Terminal**, **drop-in embeddable live chart widgets** for newsletters/blogs, and **one-click Markdown & X thread publishing**, cross-verified directly against **Solana Mainnet RPC**.
 
 ---
