@@ -14,9 +14,22 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://tailpulse.vercel.app"),
   title: "TailPulse — Solana Long-Tail Survival & Narrative Intelligence",
   description:
     "Live Solana launchpad liquidity survival study, narrative rotation terminal, embeddable data-journalism widgets, and Solana RPC verification powered by CoinGecko API.",
+  openGraph: {
+    title: "TailPulse — Solana Long-Tail Survival & Narrative Intelligence",
+    description: "Live Solana launchpad liquidity survival study, narrative rotation terminal, embeddable data-journalism widgets, and Solana RPC verification powered by CoinGecko API.",
+    url: "https://tailpulse.vercel.app",
+    siteName: "TailPulse",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "TailPulse — Solana Long-Tail Survival & Narrative Intelligence",
+    description: "Live Solana launchpad liquidity survival study, narrative rotation terminal, embeddable data-journalism widgets, and Solana RPC verification powered by CoinGecko API.",
+  },
 };
 
 export default function RootLayout({
