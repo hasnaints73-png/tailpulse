@@ -178,10 +178,12 @@ export function TailPulseApp({
       startedLabel: new Date(snapshots.startedAt).toLocaleDateString("en-US", {
         month: "short",
         day: "numeric",
+        timeZone: "UTC",
       }),
       latestLabel: new Date(snapshots.lastCapturedAt).toLocaleDateString("en-US", {
         month: "short",
         day: "numeric",
+        timeZone: "UTC",
       }),
     };
   }, [snapshots]);
