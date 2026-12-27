@@ -1,8 +1,8 @@
 {
   "version": 1,
   "startedAt": "2026-12-04T23:09:12.334Z",
-  "lastCapturedAt": "2026-12-27T08:52:41.189Z",
-  "snapshotCount": 70,
+  "lastCapturedAt": "2026-12-27T16:14:14.330Z",
+  "snapshotCount": 71,
   "snapshotsTimeline": [
     {
       "ts": "2026-12-04T23:09:12.334Z",
@@ -493,6 +493,13 @@
       "survivalRate25k": 35,
       "totalLiquidityUsd": 24006694,
       "totalVolume24hUsd": 520485509
+    },
+    {
+      "ts": "2026-12-27T16:14:14.330Z",
+      "totalPools": 60,
+      "survivalRate25k": 30,
+      "totalLiquidityUsd": 20491321,
+      "totalVolume24hUsd": 473549891
     }
   ],
   "trackedPools": {
@@ -2970,14 +2977,14 @@
       "baseSymbol": "CLAUDIA",
       "dexName": "PumpSwap",
       "firstSeenAt": "2026-12-04T23:09:12.334Z",
-      "lastSeenAt": "2026-12-27T08:52:41.189Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
       "initialReserveUsd": 376659.27,
       "initialPriceUsd": 0.007509470409734208,
-      "latestReserveUsd": 429537.06,
-      "latestPriceUsd": 0.0077608549651287,
+      "latestReserveUsd": 420623.73,
+      "latestPriceUsd": 0.0073742287959460895,
       "peakReserveUsd": 565857.6,
-      "reserveChangePct": 14,
-      "priceChangePct": 3.3,
+      "reserveChangePct": 11.7,
+      "priceChangePct": -1.8,
       "observations": [
         {
           "ts": "2026-12-04T23:09:12.334Z",
@@ -3466,9 +3473,17 @@
           "volume24hUsd": 299728.76,
           "uniqueTraders24h": 1179,
           "survivalScore": 80
+        },
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 420623.73,
+          "priceUsd": 0.0073742287959460895,
+          "volume24hUsd": 295591.83,
+          "uniqueTraders24h": 1225,
+          "survivalScore": 80
         }
       ],
-      "trajectoryStatus": "Expanding"
+      "trajectoryStatus": "Holding"
     },
     "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD": {
       "address": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
@@ -3758,14 +3773,14 @@
       "baseSymbol": "SOL",
       "dexName": "Orca",
       "firstSeenAt": "2026-12-04T23:09:12.334Z",
-      "lastSeenAt": "2026-12-27T08:52:41.189Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
       "initialReserveUsd": 13397706.5,
       "initialPriceUsd": 54.48185344819533,
-      "latestReserveUsd": 15657950.01,
-      "latestPriceUsd": 60.4601006173,
-      "peakReserveUsd": 15657950.01,
-      "reserveChangePct": 16.9,
-      "priceChangePct": 11,
+      "latestReserveUsd": 16040605.16,
+      "latestPriceUsd": 60.6952727111,
+      "peakReserveUsd": 16040605.16,
+      "reserveChangePct": 19.7,
+      "priceChangePct": 11.4,
       "observations": [
         {
           "ts": "2026-12-04T23:09:12.334Z",
@@ -4325,6 +4340,14 @@
           "priceUsd": 60.4601006173,
           "volume24hUsd": 25986233.23,
           "uniqueTraders24h": 8662,
+          "survivalScore": 80
+        },
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 16040605.16,
+          "priceUsd": 60.6952727111,
+          "volume24hUsd": 32204774.96,
+          "uniqueTraders24h": 8962,
           "survivalScore": 80
         }
       ],
@@ -10878,14 +10901,14 @@
       "baseSymbol": "JOB",
       "dexName": "PumpSwap",
       "firstSeenAt": "2026-12-05T14:25:35.826Z",
-      "lastSeenAt": "2026-12-27T08:52:41.189Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
       "initialReserveUsd": 212407.69,
       "initialPriceUsd": 0.0041141562275184874,
-      "latestReserveUsd": 71551.81,
-      "latestPriceUsd": 0.00024264280570969845,
+      "latestReserveUsd": 60369.5,
+      "latestPriceUsd": 0.00016557887498451309,
       "peakReserveUsd": 256374.58,
-      "reserveChangePct": -66.3,
-      "priceChangePct": -94.1,
+      "reserveChangePct": -71.6,
+      "priceChangePct": -96,
       "observations": [
         {
           "ts": "2026-12-05T14:25:35.826Z",
@@ -11157,6 +11180,14 @@
           "priceUsd": 0.00024264280570969845,
           "volume24hUsd": 1032061.35,
           "uniqueTraders24h": 727,
+          "survivalScore": 60
+        },
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 60369.5,
+          "priceUsd": 0.00016557887498451309,
+          "volume24hUsd": 1167055.54,
+          "uniqueTraders24h": 726,
           "survivalScore": 60
         }
       ],
@@ -16512,14 +16543,14 @@
       "baseSymbol": "SOL",
       "dexName": "Humidifi",
       "firstSeenAt": "2026-12-07T15:27:55.294Z",
-      "lastSeenAt": "2026-12-27T08:52:41.189Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
       "initialReserveUsd": 101508.58,
       "initialPriceUsd": 61.1287143149,
-      "latestReserveUsd": 94252.57,
-      "latestPriceUsd": 60.6336194074,
+      "latestReserveUsd": 94585.64,
+      "latestPriceUsd": 60.8784698564,
       "peakReserveUsd": 101508.58,
-      "reserveChangePct": -7.1,
-      "priceChangePct": -0.8,
+      "reserveChangePct": -6.8,
+      "priceChangePct": -0.4,
       "observations": [
         {
           "ts": "2026-12-07T15:27:55.294Z",
@@ -16647,6 +16678,14 @@
           "priceUsd": 60.6336194074,
           "volume24hUsd": 15737695.47,
           "uniqueTraders24h": 6634,
+          "survivalScore": 60
+        },
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 94585.64,
+          "priceUsd": 60.8784698564,
+          "volume24hUsd": 16494394.63,
+          "uniqueTraders24h": 6963,
           "survivalScore": 60
         }
       ],
@@ -21906,14 +21945,14 @@
       "baseSymbol": "TWO",
       "dexName": "PumpSwap",
       "firstSeenAt": "2026-12-10T06:54:29.265Z",
-      "lastSeenAt": "2026-12-24T23:28:51.687Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
       "initialReserveUsd": 72893.85,
       "initialPriceUsd": 0.0009195783013906454,
-      "latestReserveUsd": 134495.29,
-      "latestPriceUsd": 0.0017861414468306293,
+      "latestReserveUsd": 95672.24,
+      "latestPriceUsd": 0.0009167359535821758,
       "peakReserveUsd": 202214.84,
-      "reserveChangePct": 84.5,
-      "priceChangePct": 94.2,
+      "reserveChangePct": 31.2,
+      "priceChangePct": -0.3,
       "observations": [
         {
           "ts": "2026-12-10T06:54:29.265Z",
@@ -22274,6 +22313,14 @@
           "volume24hUsd": 217290.58,
           "uniqueTraders24h": 1081,
           "survivalScore": 80
+        },
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 95672.24,
+          "priceUsd": 0.0009167359535821758,
+          "volume24hUsd": 165521.94,
+          "uniqueTraders24h": 878,
+          "survivalScore": 60
         }
       ],
       "trajectoryStatus": "Expanding"
@@ -24840,14 +24887,14 @@
       "baseSymbol": "pippin",
       "dexName": "Raydium",
       "firstSeenAt": "2026-12-11T15:20:48.901Z",
-      "lastSeenAt": "2026-12-11T15:20:48.901Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
       "initialReserveUsd": 2217424.88,
       "initialPriceUsd": 0.009813146587056832,
-      "latestReserveUsd": 2217424.88,
-      "latestPriceUsd": 0.009813146587056832,
-      "peakReserveUsd": 2217424.88,
-      "reserveChangePct": 0,
-      "priceChangePct": 0,
+      "latestReserveUsd": 2589288.87,
+      "latestPriceUsd": 0.012321809143669628,
+      "peakReserveUsd": 2589288.87,
+      "reserveChangePct": 16.8,
+      "priceChangePct": 25.6,
       "observations": [
         {
           "ts": "2026-12-11T15:20:48.901Z",
@@ -24856,9 +24903,17 @@
           "volume24hUsd": 600172.74,
           "uniqueTraders24h": 1370,
           "survivalScore": 80
+        },
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 2589288.87,
+          "priceUsd": 0.012321809143669628,
+          "volume24hUsd": 1673660.63,
+          "uniqueTraders24h": 561,
+          "survivalScore": 80
         }
       ],
-      "trajectoryStatus": "Holding"
+      "trajectoryStatus": "Expanding"
     },
     "9CbXm38C6PWDxidETQZmYBGmCYoCkrA91DDUhz4wgNG5": {
       "address": "9CbXm38C6PWDxidETQZmYBGmCYoCkrA91DDUhz4wgNG5",
@@ -26964,14 +27019,14 @@
       "baseSymbol": "AgenC",
       "dexName": "PumpSwap",
       "firstSeenAt": "2026-12-13T00:13:56.603Z",
-      "lastSeenAt": "2026-12-27T08:52:41.189Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
       "initialReserveUsd": 139945.52,
       "initialPriceUsd": 0.0014377017504546927,
-      "latestReserveUsd": 183266.42,
-      "latestPriceUsd": 0.0019243618027242218,
+      "latestReserveUsd": 178416.12,
+      "latestPriceUsd": 0.0018107887842622069,
       "peakReserveUsd": 257437.16,
-      "reserveChangePct": 31,
-      "priceChangePct": 33.8,
+      "reserveChangePct": 27.5,
+      "priceChangePct": 26,
       "observations": [
         {
           "ts": "2026-12-13T00:13:56.603Z",
@@ -27355,6 +27410,14 @@
           "priceUsd": 0.0019243618027242218,
           "volume24hUsd": 250181.85,
           "uniqueTraders24h": 1806,
+          "survivalScore": 80
+        },
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 178416.12,
+          "priceUsd": 0.0018107887842622069,
+          "volume24hUsd": 278833.3,
+          "uniqueTraders24h": 1905,
           "survivalScore": 80
         }
       ],
@@ -52586,14 +52649,14 @@
       "baseSymbol": "SOLC",
       "dexName": "PumpSwap",
       "firstSeenAt": "2026-12-21T19:01:24.395Z",
-      "lastSeenAt": "2026-12-27T08:52:41.189Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
       "initialReserveUsd": 93943.48,
       "initialPriceUsd": 0.0015596468335627941,
-      "latestReserveUsd": 102152.88,
-      "latestPriceUsd": 0.001213936847972325,
+      "latestReserveUsd": 106861.15,
+      "latestPriceUsd": 0.0013154169489289756,
       "peakReserveUsd": 159308.81,
-      "reserveChangePct": 8.7,
-      "priceChangePct": -22.2,
+      "reserveChangePct": 13.8,
+      "priceChangePct": -15.7,
       "observations": [
         {
           "ts": "2026-12-21T19:01:24.395Z",
@@ -52778,9 +52841,17 @@
           "volume24hUsd": 359682.39,
           "uniqueTraders24h": 2018,
           "survivalScore": 80
+        },
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 106861.15,
+          "priceUsd": 0.0013154169489289756,
+          "volume24hUsd": 443673.3,
+          "uniqueTraders24h": 2751,
+          "survivalScore": 80
         }
       ],
-      "trajectoryStatus": "Holding"
+      "trajectoryStatus": "Expanding"
     },
     "5mShhnaiwna5kbQvStXnq3SrHmjhRnXdQdvwFTarLQ8X": {
       "address": "5mShhnaiwna5kbQvStXnq3SrHmjhRnXdQdvwFTarLQ8X",
@@ -63760,14 +63831,14 @@
       "baseSymbol": "ZOGE",
       "dexName": "Raydium",
       "firstSeenAt": "2026-12-24T23:28:51.687Z",
-      "lastSeenAt": "2026-12-27T01:32:07.628Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
       "initialReserveUsd": 82577.68,
       "initialPriceUsd": 0.0014368931400546739,
-      "latestReserveUsd": 93055.61,
-      "latestPriceUsd": 0.0018088492526131415,
+      "latestReserveUsd": 98582.73,
+      "latestPriceUsd": 0.0020067916351267125,
       "peakReserveUsd": 98952.88,
-      "reserveChangePct": 12.7,
-      "priceChangePct": 25.9,
+      "reserveChangePct": 19.4,
+      "priceChangePct": 39.7,
       "observations": [
         {
           "ts": "2026-12-24T23:28:51.687Z",
@@ -63807,6 +63878,14 @@
           "priceUsd": 0.0018088492526131415,
           "volume24hUsd": 116653.72,
           "uniqueTraders24h": 2451,
+          "survivalScore": 60
+        },
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 98582.73,
+          "priceUsd": 0.0020067916351267125,
+          "volume24hUsd": 118714.01,
+          "uniqueTraders24h": 2467,
           "survivalScore": 60
         }
       ],
@@ -65410,14 +65489,14 @@
       "baseSymbol": "JELLYT",
       "dexName": "PumpSwap",
       "firstSeenAt": "2026-12-25T13:52:38.118Z",
-      "lastSeenAt": "2026-12-27T08:52:41.189Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
       "initialReserveUsd": 80369.35,
       "initialPriceUsd": 0.00103835110886063,
-      "latestReserveUsd": 36612.57,
-      "latestPriceUsd": 0.00019692854083720295,
+      "latestReserveUsd": 32021.56,
+      "latestPriceUsd": 0.00015049583307966184,
       "peakReserveUsd": 80369.35,
-      "reserveChangePct": -54.4,
-      "priceChangePct": -81,
+      "reserveChangePct": -60.2,
+      "priceChangePct": -85.5,
       "observations": [
         {
           "ts": "2026-12-25T13:52:38.118Z",
@@ -65489,6 +65568,14 @@
           "priceUsd": 0.00019692854083720295,
           "volume24hUsd": 381973.84,
           "uniqueTraders24h": 2490,
+          "survivalScore": 60
+        },
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 32021.56,
+          "priceUsd": 0.00015049583307966184,
+          "volume24hUsd": 304583.89,
+          "uniqueTraders24h": 2061,
           "survivalScore": 60
         }
       ],
@@ -66472,14 +66559,14 @@
       "baseSymbol": "TAPP",
       "dexName": "PumpSwap",
       "firstSeenAt": "2026-12-25T19:52:03.478Z",
-      "lastSeenAt": "2026-12-27T08:52:41.189Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
       "initialReserveUsd": 73064.97,
       "initialPriceUsd": 0.0009683029494667421,
-      "latestReserveUsd": 48053.34,
-      "latestPriceUsd": 0.00036008277302411256,
+      "latestReserveUsd": 41932.02,
+      "latestPriceUsd": 0.0002654306730189414,
       "peakReserveUsd": 83887.4,
-      "reserveChangePct": -34.2,
-      "priceChangePct": -62.8,
+      "reserveChangePct": -42.6,
+      "priceChangePct": -72.6,
       "observations": [
         {
           "ts": "2026-12-25T19:52:03.478Z",
@@ -66543,6 +66630,14 @@
           "priceUsd": 0.00036008277302411256,
           "volume24hUsd": 1261748.78,
           "uniqueTraders24h": 5621,
+          "survivalScore": 60
+        },
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 41932.02,
+          "priceUsd": 0.0002654306730189414,
+          "volume24hUsd": 968727.45,
+          "uniqueTraders24h": 4710,
           "survivalScore": 60
         }
       ],
@@ -68094,14 +68189,14 @@
       "baseSymbol": "$1",
       "dexName": "Raydium",
       "firstSeenAt": "2026-12-26T05:57:36.117Z",
-      "lastSeenAt": "2026-12-27T08:52:41.189Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
       "initialReserveUsd": 232372.39,
       "initialPriceUsd": 0.000612730690309527,
-      "latestReserveUsd": 395175.49,
-      "latestPriceUsd": 0.0017185601413947243,
+      "latestReserveUsd": 351454.01,
+      "latestPriceUsd": 0.0013499737505588262,
       "peakReserveUsd": 395175.49,
-      "reserveChangePct": 70.1,
-      "priceChangePct": 180.5,
+      "reserveChangePct": 51.2,
+      "priceChangePct": 120.3,
       "observations": [
         {
           "ts": "2026-12-26T05:57:36.117Z",
@@ -68149,6 +68244,14 @@
           "priceUsd": 0.0017185601413947243,
           "volume24hUsd": 1539212.97,
           "uniqueTraders24h": 5331,
+          "survivalScore": 80
+        },
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 351454.01,
+          "priceUsd": 0.0013499737505588262,
+          "volume24hUsd": 1741882.66,
+          "uniqueTraders24h": 5770,
           "survivalScore": 80
         }
       ],
@@ -69030,14 +69133,14 @@
       "baseSymbol": "FlyTrader",
       "dexName": "PumpSwap",
       "firstSeenAt": "2026-12-26T13:10:53.489Z",
-      "lastSeenAt": "2026-12-27T08:52:41.189Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
       "initialReserveUsd": 29806.04,
       "initialPriceUsd": 0.00017313783697594644,
-      "latestReserveUsd": 19578.85,
-      "latestPriceUsd": 0.00007004754978802034,
+      "latestReserveUsd": 18461.88,
+      "latestPriceUsd": 0.00006232534338400894,
       "peakReserveUsd": 29806.04,
-      "reserveChangePct": -34.3,
-      "priceChangePct": -59.5,
+      "reserveChangePct": -38.1,
+      "priceChangePct": -64,
       "observations": [
         {
           "ts": "2026-12-26T13:10:53.489Z",
@@ -69077,6 +69180,14 @@
           "priceUsd": 0.00007004754978802034,
           "volume24hUsd": 1138626.12,
           "uniqueTraders24h": 5238,
+          "survivalScore": 30
+        },
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 18461.88,
+          "priceUsd": 0.00006232534338400894,
+          "volume24hUsd": 395193.97,
+          "uniqueTraders24h": 2393,
           "survivalScore": 30
         }
       ],
@@ -69684,7 +69795,7 @@
       "baseSymbol": "Freenet",
       "dexName": "PumpSwap",
       "firstSeenAt": "2026-12-26T18:07:47.707Z",
-      "lastSeenAt": "2026-12-27T08:52:41.189Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
       "initialReserveUsd": 186740.5,
       "initialPriceUsd": 0.0001145694464,
       "latestReserveUsd": 0,
@@ -69724,6 +69835,14 @@
           "volume24hUsd": 27462107.91,
           "uniqueTraders24h": 2046,
           "survivalScore": 30
+        },
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 0,
+          "priceUsd": 0.0001078225215,
+          "volume24hUsd": 19771201.74,
+          "uniqueTraders24h": 2034,
+          "survivalScore": 30
         }
       ],
       "trajectoryStatus": "Rugged (<$5K)"
@@ -69734,14 +69853,14 @@
       "baseSymbol": "FCR",
       "dexName": "PumpSwap",
       "firstSeenAt": "2026-12-26T18:07:47.707Z",
-      "lastSeenAt": "2026-12-27T08:52:41.189Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
       "initialReserveUsd": 281631.48,
       "initialPriceUsd": 3.6124908906,
-      "latestReserveUsd": 360857.8,
-      "latestPriceUsd": 3.9035483931,
+      "latestReserveUsd": 0,
+      "latestPriceUsd": 3.9503882122,
       "peakReserveUsd": 360857.8,
-      "reserveChangePct": 28.1,
-      "priceChangePct": 8.1,
+      "reserveChangePct": -100,
+      "priceChangePct": 9.4,
       "observations": [
         {
           "ts": "2026-12-26T18:07:47.707Z",
@@ -69774,9 +69893,17 @@
           "volume24hUsd": 42548490.91,
           "uniqueTraders24h": 1941,
           "survivalScore": 80
+        },
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 0,
+          "priceUsd": 3.9503882122,
+          "volume24hUsd": 35267886.85,
+          "uniqueTraders24h": 1937,
+          "survivalScore": 30
         }
       ],
-      "trajectoryStatus": "Expanding"
+      "trajectoryStatus": "Rugged (<$5K)"
     },
     "F71cFokK19KPLfV975VJMB7GW7a1AhKGnKRAik7X3QJH": {
       "address": "F71cFokK19KPLfV975VJMB7GW7a1AhKGnKRAik7X3QJH",
@@ -69910,14 +70037,14 @@
       "baseSymbol": "DEX",
       "dexName": "PumpSwap",
       "firstSeenAt": "2026-12-26T18:07:47.707Z",
-      "lastSeenAt": "2026-12-27T08:52:41.189Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
       "initialReserveUsd": 15132.96,
       "initialPriceUsd": 0.00004939142470931029,
-      "latestReserveUsd": 18206.01,
-      "latestPriceUsd": 0.00006929003815149596,
+      "latestReserveUsd": 11332.33,
+      "latestPriceUsd": 0.000028685381787579362,
       "peakReserveUsd": 18206.01,
-      "reserveChangePct": 20.3,
-      "priceChangePct": 40.3,
+      "reserveChangePct": -25.1,
+      "priceChangePct": -41.9,
       "observations": [
         {
           "ts": "2026-12-26T18:07:47.707Z",
@@ -69950,9 +70077,17 @@
           "volume24hUsd": 1039967.46,
           "uniqueTraders24h": 4937,
           "survivalScore": 30
+        },
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 11332.33,
+          "priceUsd": 0.000028685381787579362,
+          "volume24hUsd": 280834.13,
+          "uniqueTraders24h": 1778,
+          "survivalScore": 30
         }
       ],
-      "trajectoryStatus": "Expanding"
+      "trajectoryStatus": "Draining"
     },
     "DNQuNjS9pNoYGYKSD4jkH3THgX8vVTUHBq36EGVPmB3Z": {
       "address": "DNQuNjS9pNoYGYKSD4jkH3THgX8vVTUHBq36EGVPmB3Z",
@@ -70480,7 +70615,7 @@
       "baseSymbol": "UGR",
       "dexName": "PumpSwap",
       "firstSeenAt": "2026-12-26T21:53:50.100Z",
-      "lastSeenAt": "2026-12-27T08:52:41.189Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
       "initialReserveUsd": 0.08,
       "initialPriceUsd": 0.431915218,
       "latestReserveUsd": 0,
@@ -70512,6 +70647,14 @@
           "volume24hUsd": 23799358.53,
           "uniqueTraders24h": 26,
           "survivalScore": 30
+        },
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 0,
+          "priceUsd": 0.431915218,
+          "volume24hUsd": 23799358.53,
+          "uniqueTraders24h": 26,
+          "survivalScore": 30
         }
       ],
       "trajectoryStatus": "Rugged (<$5K)"
@@ -70522,7 +70665,7 @@
       "baseSymbol": "UGR",
       "dexName": "PumpSwap",
       "firstSeenAt": "2026-12-26T21:53:50.100Z",
-      "lastSeenAt": "2026-12-27T08:52:41.189Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
       "initialReserveUsd": 0.63,
       "initialPriceUsd": 1.4915577461,
       "latestReserveUsd": 0.63,
@@ -70554,6 +70697,14 @@
           "volume24hUsd": 16401357.53,
           "uniqueTraders24h": 84,
           "survivalScore": 30
+        },
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 0.63,
+          "priceUsd": 1.4915577461,
+          "volume24hUsd": 16401357.53,
+          "uniqueTraders24h": 84,
+          "survivalScore": 30
         }
       ],
       "trajectoryStatus": "Rugged (<$5K)"
@@ -70564,14 +70715,14 @@
       "baseSymbol": "DEXDATA",
       "dexName": "PumpSwap",
       "firstSeenAt": "2026-12-26T21:53:50.100Z",
-      "lastSeenAt": "2026-12-27T08:52:41.189Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
       "initialReserveUsd": 32556.63,
       "initialPriceUsd": 0.00016364412141380485,
-      "latestReserveUsd": 30955.78,
-      "latestPriceUsd": 0.0001477765150261907,
+      "latestReserveUsd": 27312.84,
+      "latestPriceUsd": 0.00011528087299350001,
       "peakReserveUsd": 33517.21,
-      "reserveChangePct": -4.9,
-      "priceChangePct": -9.7,
+      "reserveChangePct": -16.1,
+      "priceChangePct": -29.6,
       "observations": [
         {
           "ts": "2026-12-26T21:53:50.100Z",
@@ -70595,6 +70746,14 @@
           "priceUsd": 0.0001477765150261907,
           "volume24hUsd": 451520.53,
           "uniqueTraders24h": 1760,
+          "survivalScore": 60
+        },
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 27312.84,
+          "priceUsd": 0.00011528087299350001,
+          "volume24hUsd": 200261.35,
+          "uniqueTraders24h": 1125,
           "survivalScore": 60
         }
       ],
@@ -71168,7 +71327,7 @@
       "baseSymbol": "UGR",
       "dexName": "PumpSwap",
       "firstSeenAt": "2026-12-27T01:32:07.628Z",
-      "lastSeenAt": "2026-12-27T08:52:41.189Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
       "initialReserveUsd": 591591.98,
       "initialPriceUsd": 0.5204032653,
       "latestReserveUsd": 0,
@@ -71192,6 +71351,14 @@
           "volume24hUsd": 30161772.97,
           "uniqueTraders24h": 44,
           "survivalScore": 30
+        },
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 0,
+          "priceUsd": 0.560368915,
+          "volume24hUsd": 30161772.97,
+          "uniqueTraders24h": 44,
+          "survivalScore": 30
         }
       ],
       "trajectoryStatus": "Rugged (<$5K)"
@@ -71202,7 +71369,7 @@
       "baseSymbol": "ATTENTION",
       "dexName": "PumpSwap",
       "firstSeenAt": "2026-12-27T01:32:07.628Z",
-      "lastSeenAt": "2026-12-27T08:52:41.189Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
       "initialReserveUsd": 0.01,
       "initialPriceUsd": 0.00006111527656,
       "latestReserveUsd": 0,
@@ -71226,6 +71393,14 @@
           "volume24hUsd": 14894620.23,
           "uniqueTraders24h": 2028,
           "survivalScore": 30
+        },
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 0,
+          "priceUsd": 0.0001812647515,
+          "volume24hUsd": 14894620.23,
+          "uniqueTraders24h": 2028,
+          "survivalScore": 30
         }
       ],
       "trajectoryStatus": "Rugged (<$5K)"
@@ -71236,7 +71411,7 @@
       "baseSymbol": "UGR",
       "dexName": "PumpSwap",
       "firstSeenAt": "2026-12-27T01:32:07.628Z",
-      "lastSeenAt": "2026-12-27T08:52:41.189Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
       "initialReserveUsd": 0,
       "initialPriceUsd": 0.4529271529,
       "latestReserveUsd": 0,
@@ -71255,6 +71430,14 @@
         },
         {
           "ts": "2026-12-27T08:52:41.189Z",
+          "reserveUsd": 0,
+          "priceUsd": 0.4529271529,
+          "volume24hUsd": 14741250.51,
+          "uniqueTraders24h": 850,
+          "survivalScore": 30
+        },
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
           "reserveUsd": 0,
           "priceUsd": 0.4529271529,
           "volume24hUsd": 14741250.51,
@@ -71850,14 +72033,14 @@
       "baseSymbol": "UGR",
       "dexName": "PumpSwap",
       "firstSeenAt": "2026-12-27T08:52:41.189Z",
-      "lastSeenAt": "2026-12-27T08:52:41.189Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
       "initialReserveUsd": 513226.97,
       "initialPriceUsd": 0.647023984,
-      "latestReserveUsd": 513226.97,
-      "latestPriceUsd": 0.647023984,
+      "latestReserveUsd": 0,
+      "latestPriceUsd": 0.6899102078,
       "peakReserveUsd": 513226.97,
-      "reserveChangePct": 0,
-      "priceChangePct": 0,
+      "reserveChangePct": -100,
+      "priceChangePct": 6.6,
       "observations": [
         {
           "ts": "2026-12-27T08:52:41.189Z",
@@ -71866,9 +72049,17 @@
           "volume24hUsd": 34546614.55,
           "uniqueTraders24h": 22,
           "survivalScore": 80
+        },
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 0,
+          "priceUsd": 0.6899102078,
+          "volume24hUsd": 73376201.94,
+          "uniqueTraders24h": 30,
+          "survivalScore": 30
         }
       ],
-      "trajectoryStatus": "Holding"
+      "trajectoryStatus": "Rugged (<$5K)"
     },
     "9X8tqvAAtWYFVUMvujF57FLyFCetJFRxkSafcGXEwneH": {
       "address": "9X8tqvAAtWYFVUMvujF57FLyFCetJFRxkSafcGXEwneH",
@@ -71876,14 +72067,14 @@
       "baseSymbol": "RFN",
       "dexName": "PumpSwap",
       "firstSeenAt": "2026-12-27T08:52:41.189Z",
-      "lastSeenAt": "2026-12-27T08:52:41.189Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
       "initialReserveUsd": 0.01,
       "initialPriceUsd": 2.50280994e-8,
-      "latestReserveUsd": 0.01,
-      "latestPriceUsd": 2.50280994e-8,
-      "peakReserveUsd": 0.01,
-      "reserveChangePct": 0,
-      "priceChangePct": 0,
+      "latestReserveUsd": 0.02,
+      "latestPriceUsd": 0.000003240690224,
+      "peakReserveUsd": 0.02,
+      "reserveChangePct": 100,
+      "priceChangePct": 12848.2,
       "observations": [
         {
           "ts": "2026-12-27T08:52:41.189Z",
@@ -71891,6 +72082,14 @@
           "priceUsd": 2.50280994e-8,
           "volume24hUsd": 16803896.95,
           "uniqueTraders24h": 1993,
+          "survivalScore": 30
+        },
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 0.02,
+          "priceUsd": 0.000003240690224,
+          "volume24hUsd": 16803897.2,
+          "uniqueTraders24h": 1994,
           "survivalScore": 30
         }
       ],
@@ -71902,7 +72101,7 @@
       "baseSymbol": "TRUMPCUBA",
       "dexName": "PumpSwap",
       "firstSeenAt": "2026-12-27T08:52:41.189Z",
-      "lastSeenAt": "2026-12-27T08:52:41.189Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
       "initialReserveUsd": 0.05,
       "initialPriceUsd": 0.006002631741,
       "latestReserveUsd": 0.05,
@@ -71918,6 +72117,14 @@
           "volume24hUsd": 15519008.26,
           "uniqueTraders24h": 2029,
           "survivalScore": 30
+        },
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 0.05,
+          "priceUsd": 0.006002631741,
+          "volume24hUsd": 15519008.26,
+          "uniqueTraders24h": 2029,
+          "survivalScore": 30
         }
       ],
       "trajectoryStatus": "Rugged (<$5K)"
@@ -71928,7 +72135,7 @@
       "baseSymbol": "HNY2027",
       "dexName": "PumpSwap",
       "firstSeenAt": "2026-12-27T08:52:41.189Z",
-      "lastSeenAt": "2026-12-27T08:52:41.189Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
       "initialReserveUsd": 0.07,
       "initialPriceUsd": 0.002543686638,
       "latestReserveUsd": 0.07,
@@ -71944,6 +72151,14 @@
           "volume24hUsd": 15113387.34,
           "uniqueTraders24h": 2030,
           "survivalScore": 30
+        },
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 0.07,
+          "priceUsd": 0.002543686638,
+          "volume24hUsd": 15113387.34,
+          "uniqueTraders24h": 2030,
+          "survivalScore": 30
         }
       ],
       "trajectoryStatus": "Rugged (<$5K)"
@@ -71954,20 +72169,28 @@
       "baseSymbol": "CUBA",
       "dexName": "PumpSwap",
       "firstSeenAt": "2026-12-27T08:52:41.189Z",
-      "lastSeenAt": "2026-12-27T08:52:41.189Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
       "initialReserveUsd": 24.82,
       "initialPriceUsd": 0.00004868453207,
-      "latestReserveUsd": 24.82,
-      "latestPriceUsd": 0.00004868453207,
+      "latestReserveUsd": 0,
+      "latestPriceUsd": 0.0001453089301,
       "peakReserveUsd": 24.82,
-      "reserveChangePct": 0,
-      "priceChangePct": 0,
+      "reserveChangePct": -100,
+      "priceChangePct": 198.5,
       "observations": [
         {
           "ts": "2026-12-27T08:52:41.189Z",
           "reserveUsd": 24.82,
           "priceUsd": 0.00004868453207,
           "volume24hUsd": 14914979.4,
+          "uniqueTraders24h": 1980,
+          "survivalScore": 30
+        },
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 0,
+          "priceUsd": 0.0001453089301,
+          "volume24hUsd": 14914979.41,
           "uniqueTraders24h": 1980,
           "survivalScore": 30
         }
@@ -72006,14 +72229,14 @@
       "baseSymbol": "486",
       "dexName": "PumpSwap",
       "firstSeenAt": "2026-12-27T08:52:41.189Z",
-      "lastSeenAt": "2026-12-27T08:52:41.189Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
       "initialReserveUsd": 48650.88,
       "initialPriceUsd": 0.000411403704664394,
-      "latestReserveUsd": 48650.88,
-      "latestPriceUsd": 0.000411403704664394,
+      "latestReserveUsd": 40272.69,
+      "latestPriceUsd": 0.0002854952448424811,
       "peakReserveUsd": 48650.88,
-      "reserveChangePct": 0,
-      "priceChangePct": 0,
+      "reserveChangePct": -17.2,
+      "priceChangePct": -30.6,
       "observations": [
         {
           "ts": "2026-12-27T08:52:41.189Z",
@@ -72021,6 +72244,14 @@
           "priceUsd": 0.000411403704664394,
           "volume24hUsd": 185026.49,
           "uniqueTraders24h": 824,
+          "survivalScore": 60
+        },
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 40272.69,
+          "priceUsd": 0.0002854952448424811,
+          "volume24hUsd": 266875.55,
+          "uniqueTraders24h": 1157,
           "survivalScore": 60
         }
       ],
@@ -72032,14 +72263,14 @@
       "baseSymbol": "BLASTED",
       "dexName": "PumpSwap",
       "firstSeenAt": "2026-12-27T08:52:41.189Z",
-      "lastSeenAt": "2026-12-27T08:52:41.189Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
       "initialReserveUsd": 4343.96,
       "initialPriceUsd": 0.000005526764361788415,
-      "latestReserveUsd": 4343.96,
-      "latestPriceUsd": 0.000005526764361788415,
+      "latestReserveUsd": 3682.87,
+      "latestPriceUsd": 0.00000431438017486186,
       "peakReserveUsd": 4343.96,
-      "reserveChangePct": 0,
-      "priceChangePct": 0,
+      "reserveChangePct": -15.2,
+      "priceChangePct": -21.9,
       "observations": [
         {
           "ts": "2026-12-27T08:52:41.189Z",
@@ -72047,6 +72278,14 @@
           "priceUsd": 0.000005526764361788415,
           "volume24hUsd": 1244445.37,
           "uniqueTraders24h": 5490,
+          "survivalScore": 30
+        },
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 3682.87,
+          "priceUsd": 0.00000431438017486186,
+          "volume24hUsd": 1246839.08,
+          "uniqueTraders24h": 5511,
           "survivalScore": 30
         }
       ],
@@ -72058,14 +72297,14 @@
       "baseSymbol": "Cryptokoin",
       "dexName": "PumpSwap",
       "firstSeenAt": "2026-12-27T08:52:41.189Z",
-      "lastSeenAt": "2026-12-27T08:52:41.189Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
       "initialReserveUsd": 6086.07,
       "initialPriceUsd": 0.000010064201502464424,
-      "latestReserveUsd": 6086.07,
-      "latestPriceUsd": 0.000010064201502464424,
+      "latestReserveUsd": 4502.08,
+      "latestPriceUsd": 0.0000059512783690380825,
       "peakReserveUsd": 6086.07,
-      "reserveChangePct": 0,
-      "priceChangePct": 0,
+      "reserveChangePct": -26,
+      "priceChangePct": -40.9,
       "observations": [
         {
           "ts": "2026-12-27T08:52:41.189Z",
@@ -72074,9 +72313,17 @@
           "volume24hUsd": 1195879.34,
           "uniqueTraders24h": 4680,
           "survivalScore": 30
+        },
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 4502.08,
+          "priceUsd": 0.0000059512783690380825,
+          "volume24hUsd": 1203646.39,
+          "uniqueTraders24h": 4737,
+          "survivalScore": 30
         }
       ],
-      "trajectoryStatus": "Holding"
+      "trajectoryStatus": "Rugged (<$5K)"
     },
     "2TBQ9xsoxH84tHLVsfsgzzRUMmz2Wt5LRthhNfRPsc6a": {
       "address": "2TBQ9xsoxH84tHLVsfsgzzRUMmz2Wt5LRthhNfRPsc6a",
@@ -72129,6 +72376,786 @@
         }
       ],
       "trajectoryStatus": "Holding"
+    },
+    "CtkmpsLFesRB4pXkoXv922QKRX5YyXiup4UH64SvDFzB": {
+      "address": "CtkmpsLFesRB4pXkoXv922QKRX5YyXiup4UH64SvDFzB",
+      "name": "🌙 BUCK / SOL",
+      "baseSymbol": "🌙 BUCK",
+      "dexName": "Pump.fun",
+      "firstSeenAt": "2026-12-27T16:14:14.330Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
+      "initialReserveUsd": 1082.12,
+      "initialPriceUsd": 0.000001458027459,
+      "latestReserveUsd": 1082.12,
+      "latestPriceUsd": 0.000001458027459,
+      "peakReserveUsd": 1082.12,
+      "reserveChangePct": 0,
+      "priceChangePct": 0,
+      "observations": [
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 1082.12,
+          "priceUsd": 0.000001458027459,
+          "volume24hUsd": 171.62,
+          "uniqueTraders24h": 3,
+          "survivalScore": 30
+        }
+      ],
+      "trajectoryStatus": "Rugged (<$5K)"
+    },
+    "FaqgCACGUmE6hagPUvfmPC4tk76LUiGdtVqVWiGwwXgG": {
+      "address": "FaqgCACGUmE6hagPUvfmPC4tk76LUiGdtVqVWiGwwXgG",
+      "name": "二珍珠 / SOL",
+      "baseSymbol": "二珍珠",
+      "dexName": "Pump.fun",
+      "firstSeenAt": "2026-12-27T16:14:14.330Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
+      "initialReserveUsd": 1975.74,
+      "initialPriceUsd": 0.000002446252189,
+      "latestReserveUsd": 1975.74,
+      "latestPriceUsd": 0.000002446252189,
+      "peakReserveUsd": 1975.74,
+      "reserveChangePct": 0,
+      "priceChangePct": 0,
+      "observations": [
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 1975.74,
+          "priceUsd": 0.000002446252189,
+          "volume24hUsd": 29.78,
+          "uniqueTraders24h": 1,
+          "survivalScore": 30
+        }
+      ],
+      "trajectoryStatus": "Rugged (<$5K)"
+    },
+    "UDvqSpBvjsQTx5C29RgupjNxrGssRTmzEk1HFhmW612": {
+      "address": "UDvqSpBvjsQTx5C29RgupjNxrGssRTmzEk1HFhmW612",
+      "name": "minecat / SOL",
+      "baseSymbol": "minecat",
+      "dexName": "Meteora DAMM V2",
+      "firstSeenAt": "2026-12-27T16:14:14.330Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
+      "initialReserveUsd": 25546.81,
+      "initialPriceUsd": 0.00001340159318,
+      "latestReserveUsd": 25546.81,
+      "latestPriceUsd": 0.00001340159318,
+      "peakReserveUsd": 25546.81,
+      "reserveChangePct": 0,
+      "priceChangePct": 0,
+      "observations": [
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 25546.81,
+          "priceUsd": 0.00001340159318,
+          "volume24hUsd": 598.21,
+          "uniqueTraders24h": 7,
+          "survivalScore": 60
+        }
+      ],
+      "trajectoryStatus": "Holding"
+    },
+    "B3vbWFuYBYpSRNHUdJqDc5ZgdDWGrx3veD7rth3q2Vmh": {
+      "address": "B3vbWFuYBYpSRNHUdJqDc5ZgdDWGrx3veD7rth3q2Vmh",
+      "name": "STENKS / SOL",
+      "baseSymbol": "STENKS",
+      "dexName": "Pump.fun",
+      "firstSeenAt": "2026-12-27T16:14:14.330Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
+      "initialReserveUsd": 0,
+      "initialPriceUsd": 0.000001712413375,
+      "latestReserveUsd": 0,
+      "latestPriceUsd": 0.000001712413375,
+      "peakReserveUsd": 0,
+      "reserveChangePct": 0,
+      "priceChangePct": 0,
+      "observations": [
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 0,
+          "priceUsd": 0.000001712413375,
+          "volume24hUsd": 1.3,
+          "uniqueTraders24h": 1,
+          "survivalScore": 30
+        }
+      ],
+      "trajectoryStatus": "Rugged (<$5K)"
+    },
+    "GbSyoJn6SDpzk2mB7oLoieD96fFCCjTUWRUpm5gnJSXG": {
+      "address": "GbSyoJn6SDpzk2mB7oLoieD96fFCCjTUWRUpm5gnJSXG",
+      "name": "HP / SOL",
+      "baseSymbol": "HP",
+      "dexName": "Meteora DBC",
+      "firstSeenAt": "2026-12-27T16:14:14.330Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
+      "initialReserveUsd": 23358.6,
+      "initialPriceUsd": 0.00002346868943,
+      "latestReserveUsd": 23358.6,
+      "latestPriceUsd": 0.00002346868943,
+      "peakReserveUsd": 23358.6,
+      "reserveChangePct": 0,
+      "priceChangePct": 0,
+      "observations": [
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 23358.6,
+          "priceUsd": 0.00002346868943,
+          "volume24hUsd": 731.15,
+          "uniqueTraders24h": 3,
+          "survivalScore": 30
+        }
+      ],
+      "trajectoryStatus": "Holding"
+    },
+    "7ctEQdc2finkfniVtuheT4KDGTULrbe6PusvNhmQRXG6": {
+      "address": "7ctEQdc2finkfniVtuheT4KDGTULrbe6PusvNhmQRXG6",
+      "name": "GOCASHBC / SOL",
+      "baseSymbol": "GOCASHBC",
+      "dexName": "Pump.fun",
+      "firstSeenAt": "2026-12-27T16:14:14.330Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
+      "initialReserveUsd": 739.6,
+      "initialPriceUsd": 0.000001035633346,
+      "latestReserveUsd": 739.6,
+      "latestPriceUsd": 0.000001035633346,
+      "peakReserveUsd": 739.6,
+      "reserveChangePct": 0,
+      "priceChangePct": 0,
+      "observations": [
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 739.6,
+          "priceUsd": 0.000001035633346,
+          "volume24hUsd": 105.99,
+          "uniqueTraders24h": 4,
+          "survivalScore": 30
+        }
+      ],
+      "trajectoryStatus": "Rugged (<$5K)"
+    },
+    "FJf4MJ8D8tXnxxTqLUtqBcP6dowC5XW4JPY4oWYH9afi": {
+      "address": "FJf4MJ8D8tXnxxTqLUtqBcP6dowC5XW4JPY4oWYH9afi",
+      "name": "Satoshiba / SOL",
+      "baseSymbol": "Satoshiba",
+      "dexName": "Raydium Launchlab",
+      "firstSeenAt": "2026-12-27T16:14:14.330Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
+      "initialReserveUsd": 2737.52,
+      "initialPriceUsd": 0.000002743496995,
+      "latestReserveUsd": 2737.52,
+      "latestPriceUsd": 0.000002743496995,
+      "peakReserveUsd": 2737.52,
+      "reserveChangePct": 0,
+      "priceChangePct": 0,
+      "observations": [
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 2737.52,
+          "priceUsd": 0.000002743496995,
+          "volume24hUsd": 30.47,
+          "uniqueTraders24h": 1,
+          "survivalScore": 30
+        }
+      ],
+      "trajectoryStatus": "Rugged (<$5K)"
+    },
+    "5yZsvLus5Jnv9uWyS2K6qEejTvf6mDjFxiRYQHKL642H": {
+      "address": "5yZsvLus5Jnv9uWyS2K6qEejTvf6mDjFxiRYQHKL642H",
+      "name": "RUN / SOL",
+      "baseSymbol": "RUN",
+      "dexName": "Pump.fun",
+      "firstSeenAt": "2026-12-27T16:14:14.330Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
+      "initialReserveUsd": 862.08,
+      "initialPriceUsd": 2.249193692e-7,
+      "latestReserveUsd": 862.08,
+      "latestPriceUsd": 2.249193692e-7,
+      "peakReserveUsd": 862.08,
+      "reserveChangePct": 0,
+      "priceChangePct": 0,
+      "observations": [
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 862.08,
+          "priceUsd": 2.249193692e-7,
+          "volume24hUsd": 67.57,
+          "uniqueTraders24h": 6,
+          "survivalScore": 30
+        }
+      ],
+      "trajectoryStatus": "Rugged (<$5K)"
+    },
+    "B7B33X1cRSxja65NiKnSryDo5xfdvKdCPF5CMp2qf5Km": {
+      "address": "B7B33X1cRSxja65NiKnSryDo5xfdvKdCPF5CMp2qf5Km",
+      "name": "A / SOL",
+      "baseSymbol": "A",
+      "dexName": "PumpSwap",
+      "firstSeenAt": "2026-12-27T16:14:14.330Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
+      "initialReserveUsd": 14886.98,
+      "initialPriceUsd": 0.000007594290427,
+      "latestReserveUsd": 14886.98,
+      "latestPriceUsd": 0.000007594290427,
+      "peakReserveUsd": 14886.98,
+      "reserveChangePct": 0,
+      "priceChangePct": 0,
+      "observations": [
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 14886.98,
+          "priceUsd": 0.000007594290427,
+          "volume24hUsd": 128.69,
+          "uniqueTraders24h": 15,
+          "survivalScore": 30
+        }
+      ],
+      "trajectoryStatus": "Holding"
+    },
+    "FAx2sbonHFsSnNKHVTp3QJWMeefR82Qm8Px3CfYWq6Qh": {
+      "address": "FAx2sbonHFsSnNKHVTp3QJWMeefR82Qm8Px3CfYWq6Qh",
+      "name": "TIBD / SOL",
+      "baseSymbol": "TIBD",
+      "dexName": "Pump.fun",
+      "firstSeenAt": "2026-12-27T16:14:14.330Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
+      "initialReserveUsd": 1702.05,
+      "initialPriceUsd": 0.000002550083177,
+      "latestReserveUsd": 1702.05,
+      "latestPriceUsd": 0.000002550083177,
+      "peakReserveUsd": 1702.05,
+      "reserveChangePct": 0,
+      "priceChangePct": 0,
+      "observations": [
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 1702.05,
+          "priceUsd": 0.000002550083177,
+          "volume24hUsd": 156.21,
+          "uniqueTraders24h": 3,
+          "survivalScore": 30
+        }
+      ],
+      "trajectoryStatus": "Rugged (<$5K)"
+    },
+    "zCuqMe2McHGMDzCXMUGSwp4kkQNsuQzDuhG8oSrHQyJ": {
+      "address": "zCuqMe2McHGMDzCXMUGSwp4kkQNsuQzDuhG8oSrHQyJ",
+      "name": "DIG / SOL",
+      "baseSymbol": "DIG",
+      "dexName": "Pump.fun",
+      "firstSeenAt": "2026-12-27T16:14:14.330Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
+      "initialReserveUsd": 3474.51,
+      "initialPriceUsd": 0.000004542274546,
+      "latestReserveUsd": 3474.51,
+      "latestPriceUsd": 0.000004542274546,
+      "peakReserveUsd": 3474.51,
+      "reserveChangePct": 0,
+      "priceChangePct": 0,
+      "observations": [
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 3474.51,
+          "priceUsd": 0.000004542274546,
+          "volume24hUsd": 141.67,
+          "uniqueTraders24h": 2,
+          "survivalScore": 30
+        }
+      ],
+      "trajectoryStatus": "Rugged (<$5K)"
+    },
+    "5PpLVdTVBn2fARArwNfhBB4ZnCBnBzZr4WvJdFuhxeBa": {
+      "address": "5PpLVdTVBn2fARArwNfhBB4ZnCBnBzZr4WvJdFuhxeBa",
+      "name": "TOGETHER / SOL",
+      "baseSymbol": "TOGETHER",
+      "dexName": "Pump.fun",
+      "firstSeenAt": "2026-12-27T16:14:14.330Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
+      "initialReserveUsd": 1619.36,
+      "initialPriceUsd": 0.000001607602526,
+      "latestReserveUsd": 1619.36,
+      "latestPriceUsd": 0.000001607602526,
+      "peakReserveUsd": 1619.36,
+      "reserveChangePct": 0,
+      "priceChangePct": 0,
+      "observations": [
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 1619.36,
+          "priceUsd": 0.000001607602526,
+          "volume24hUsd": 95.21,
+          "uniqueTraders24h": 3,
+          "survivalScore": 30
+        }
+      ],
+      "trajectoryStatus": "Rugged (<$5K)"
+    },
+    "BqB6KY2unh4KtPqM5ycqCrtuxhZKaQuz1KCHP8h9h6zf": {
+      "address": "BqB6KY2unh4KtPqM5ycqCrtuxhZKaQuz1KCHP8h9h6zf",
+      "name": "SATINU / SOL",
+      "baseSymbol": "SATINU",
+      "dexName": "Pump.fun",
+      "firstSeenAt": "2026-12-27T16:14:14.330Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
+      "initialReserveUsd": 661.01,
+      "initialPriceUsd": 3.648960509e-7,
+      "latestReserveUsd": 661.01,
+      "latestPriceUsd": 3.648960509e-7,
+      "peakReserveUsd": 661.01,
+      "reserveChangePct": 0,
+      "priceChangePct": 0,
+      "observations": [
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 661.01,
+          "priceUsd": 3.648960509e-7,
+          "volume24hUsd": 106.55,
+          "uniqueTraders24h": 5,
+          "survivalScore": 30
+        }
+      ],
+      "trajectoryStatus": "Rugged (<$5K)"
+    },
+    "3QYR2szoZHasR1aX91RbZ39nPjyKzgt59gxriAcGoZ3X": {
+      "address": "3QYR2szoZHasR1aX91RbZ39nPjyKzgt59gxriAcGoZ3X",
+      "name": "cap / SOL",
+      "baseSymbol": "cap",
+      "dexName": "Pump.fun",
+      "firstSeenAt": "2026-12-27T16:14:14.330Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
+      "initialReserveUsd": 903.76,
+      "initialPriceUsd": 0.000001424230829,
+      "latestReserveUsd": 903.76,
+      "latestPriceUsd": 0.000001424230829,
+      "peakReserveUsd": 903.76,
+      "reserveChangePct": 0,
+      "priceChangePct": 0,
+      "observations": [
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 903.76,
+          "priceUsd": 0.000001424230829,
+          "volume24hUsd": 3.41,
+          "uniqueTraders24h": 1,
+          "survivalScore": 30
+        }
+      ],
+      "trajectoryStatus": "Rugged (<$5K)"
+    },
+    "3sXU4ob19N65sGZSmjxdyxbjVYiKiCbT2are8LQoBpVj": {
+      "address": "3sXU4ob19N65sGZSmjxdyxbjVYiKiCbT2are8LQoBpVj",
+      "name": "Watch / SOL",
+      "baseSymbol": "Watch",
+      "dexName": "Pump.fun",
+      "firstSeenAt": "2026-12-27T16:14:14.330Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
+      "initialReserveUsd": 1363.09,
+      "initialPriceUsd": 0.000001704836972,
+      "latestReserveUsd": 1363.09,
+      "latestPriceUsd": 0.000001704836972,
+      "peakReserveUsd": 1363.09,
+      "reserveChangePct": 0,
+      "priceChangePct": 0,
+      "observations": [
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 1363.09,
+          "priceUsd": 0.000001704836972,
+          "volume24hUsd": 16.74,
+          "uniqueTraders24h": 2,
+          "survivalScore": 30
+        }
+      ],
+      "trajectoryStatus": "Rugged (<$5K)"
+    },
+    "B7ioLXvTqkBbmZxKqFvBU4Tf7mvjik4Dmv48yiLmf7tU": {
+      "address": "B7ioLXvTqkBbmZxKqFvBU4Tf7mvjik4Dmv48yiLmf7tU",
+      "name": "Bully / SOL",
+      "baseSymbol": "Bully",
+      "dexName": "Pump.fun",
+      "firstSeenAt": "2026-12-27T16:14:14.330Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
+      "initialReserveUsd": 1220.41,
+      "initialPriceUsd": 0.000001185805711,
+      "latestReserveUsd": 1220.41,
+      "latestPriceUsd": 0.000001185805711,
+      "peakReserveUsd": 1220.41,
+      "reserveChangePct": 0,
+      "priceChangePct": 0,
+      "observations": [
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 1220.41,
+          "priceUsd": 0.000001185805711,
+          "volume24hUsd": 44.58,
+          "uniqueTraders24h": 3,
+          "survivalScore": 30
+        }
+      ],
+      "trajectoryStatus": "Rugged (<$5K)"
+    },
+    "81U77wkYJb1jEsN4Djq2ET2MFQcHoc1Maw4WWvznaZhK": {
+      "address": "81U77wkYJb1jEsN4Djq2ET2MFQcHoc1Maw4WWvznaZhK",
+      "name": "sfs / SOL",
+      "baseSymbol": "sfs",
+      "dexName": "Pump.fun",
+      "firstSeenAt": "2026-12-27T16:14:14.330Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
+      "initialReserveUsd": 1363.08,
+      "initialPriceUsd": 0.000001703858149,
+      "latestReserveUsd": 1363.08,
+      "latestPriceUsd": 0.000001703858149,
+      "peakReserveUsd": 1363.08,
+      "reserveChangePct": 0,
+      "priceChangePct": 0,
+      "observations": [
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 1363.08,
+          "priceUsd": 0.000001703858149,
+          "volume24hUsd": 1.23,
+          "uniqueTraders24h": 2,
+          "survivalScore": 30
+        }
+      ],
+      "trajectoryStatus": "Rugged (<$5K)"
+    },
+    "7bLdB7BigmCVEazd8GKaRPVReeeciqwYWsHTTQwwMkjt": {
+      "address": "7bLdB7BigmCVEazd8GKaRPVReeeciqwYWsHTTQwwMkjt",
+      "name": "SERBAL / SOL",
+      "baseSymbol": "SERBAL",
+      "dexName": "PumpSwap",
+      "firstSeenAt": "2026-12-27T16:14:14.330Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
+      "initialReserveUsd": 27798.57,
+      "initialPriceUsd": 0.00001577020341,
+      "latestReserveUsd": 27798.57,
+      "latestPriceUsd": 0.00001577020341,
+      "peakReserveUsd": 27798.57,
+      "reserveChangePct": 0,
+      "priceChangePct": 0,
+      "observations": [
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 27798.57,
+          "priceUsd": 0.00001577020341,
+          "volume24hUsd": 3155.5,
+          "uniqueTraders24h": 30,
+          "survivalScore": 60
+        }
+      ],
+      "trajectoryStatus": "Holding"
+    },
+    "HS2sDHtBR1ks4dKM9t5paFdFWBA4y6vSVpBSMF789xD1": {
+      "address": "HS2sDHtBR1ks4dKM9t5paFdFWBA4y6vSVpBSMF789xD1",
+      "name": "LaMisery / SOL",
+      "baseSymbol": "LaMisery",
+      "dexName": "Pump.fun",
+      "firstSeenAt": "2026-12-27T16:14:14.330Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
+      "initialReserveUsd": 855.52,
+      "initialPriceUsd": 0.000001699887137,
+      "latestReserveUsd": 855.52,
+      "latestPriceUsd": 0.000001699887137,
+      "peakReserveUsd": 855.52,
+      "reserveChangePct": 0,
+      "priceChangePct": 0,
+      "observations": [
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 855.52,
+          "priceUsd": 0.000001699887137,
+          "volume24hUsd": 157.24,
+          "uniqueTraders24h": 5,
+          "survivalScore": 30
+        }
+      ],
+      "trajectoryStatus": "Rugged (<$5K)"
+    },
+    "4TwCDCmLtYbPoajJv8PNMLb2piU9vpBTtiEHnHgeLoqf": {
+      "address": "4TwCDCmLtYbPoajJv8PNMLb2piU9vpBTtiEHnHgeLoqf",
+      "name": "TOAD / SOL",
+      "baseSymbol": "TOAD",
+      "dexName": "Pump.fun",
+      "firstSeenAt": "2026-12-27T16:14:14.330Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
+      "initialReserveUsd": 35.25,
+      "initialPriceUsd": 4.011170189e-8,
+      "latestReserveUsd": 35.25,
+      "latestPriceUsd": 4.011170189e-8,
+      "peakReserveUsd": 35.25,
+      "reserveChangePct": 0,
+      "priceChangePct": 0,
+      "observations": [
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 35.25,
+          "priceUsd": 4.011170189e-8,
+          "volume24hUsd": 175.68,
+          "uniqueTraders24h": 9,
+          "survivalScore": 30
+        }
+      ],
+      "trajectoryStatus": "Rugged (<$5K)"
+    },
+    "BLWPpfvRbni1yezYVRA6m7VfQEEAY6CZmsuGA9FDaQV8": {
+      "address": "BLWPpfvRbni1yezYVRA6m7VfQEEAY6CZmsuGA9FDaQV8",
+      "name": "UGR / SOL",
+      "baseSymbol": "UGR",
+      "dexName": "PumpSwap",
+      "firstSeenAt": "2026-12-27T16:14:14.330Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
+      "initialReserveUsd": 0.02,
+      "initialPriceUsd": 0.6494209006,
+      "latestReserveUsd": 0.02,
+      "latestPriceUsd": 0.6494209006,
+      "peakReserveUsd": 0.02,
+      "reserveChangePct": 0,
+      "priceChangePct": 0,
+      "observations": [
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 0.02,
+          "priceUsd": 0.6494209006,
+          "volume24hUsd": 30813991.76,
+          "uniqueTraders24h": 32,
+          "survivalScore": 30
+        }
+      ],
+      "trajectoryStatus": "Rugged (<$5K)"
+    },
+    "FjK1ZPk8yVCL3wi3tShJ1CPULco7YX6dSxY2Ucjp37RF": {
+      "address": "FjK1ZPk8yVCL3wi3tShJ1CPULco7YX6dSxY2Ucjp37RF",
+      "name": "UGR / SOL",
+      "baseSymbol": "UGR",
+      "dexName": "PumpSwap",
+      "firstSeenAt": "2026-12-27T16:14:14.330Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
+      "initialReserveUsd": 0.13,
+      "initialPriceUsd": 1.4840590838,
+      "latestReserveUsd": 0.13,
+      "latestPriceUsd": 1.4840590838,
+      "peakReserveUsd": 0.13,
+      "reserveChangePct": 0,
+      "priceChangePct": 0,
+      "observations": [
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 0.13,
+          "priceUsd": 1.4840590838,
+          "volume24hUsd": 24193065.73,
+          "uniqueTraders24h": 23,
+          "survivalScore": 30
+        }
+      ],
+      "trajectoryStatus": "Rugged (<$5K)"
+    },
+    "9qtZgVKMrCywxKDHm3k3BxivzriGvyFQKHagKDqC4Xz9": {
+      "address": "9qtZgVKMrCywxKDHm3k3BxivzriGvyFQKHagKDqC4Xz9",
+      "name": "UGR / SOL",
+      "baseSymbol": "UGR",
+      "dexName": "PumpSwap",
+      "firstSeenAt": "2026-12-27T16:14:14.330Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
+      "initialReserveUsd": 0,
+      "initialPriceUsd": 0.6465379572,
+      "latestReserveUsd": 0,
+      "latestPriceUsd": 0.6465379572,
+      "peakReserveUsd": 0,
+      "reserveChangePct": 0,
+      "priceChangePct": 0,
+      "observations": [
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 0,
+          "priceUsd": 0.6465379572,
+          "volume24hUsd": 17797011.65,
+          "uniqueTraders24h": 26,
+          "survivalScore": 30
+        }
+      ],
+      "trajectoryStatus": "Rugged (<$5K)"
+    },
+    "52icNANTST6pBvUMFtT65ZnS3DsjkxstR24fM3ANCqHv": {
+      "address": "52icNANTST6pBvUMFtT65ZnS3DsjkxstR24fM3ANCqHv",
+      "name": "USFF / SOL",
+      "baseSymbol": "USFF",
+      "dexName": "PumpSwap",
+      "firstSeenAt": "2026-12-27T16:14:14.330Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
+      "initialReserveUsd": 0.02,
+      "initialPriceUsd": 2.1770752652,
+      "latestReserveUsd": 0.02,
+      "latestPriceUsd": 2.1770752652,
+      "peakReserveUsd": 0.02,
+      "reserveChangePct": 0,
+      "priceChangePct": 0,
+      "observations": [
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 0.02,
+          "priceUsd": 2.1770752652,
+          "volume24hUsd": 15505950.02,
+          "uniqueTraders24h": 1928,
+          "survivalScore": 30
+        }
+      ],
+      "trajectoryStatus": "Rugged (<$5K)"
+    },
+    "9WwCAGwNmUq7AGz6RJtphA4qiE7EuunVhenvWEvuGJFj": {
+      "address": "9WwCAGwNmUq7AGz6RJtphA4qiE7EuunVhenvWEvuGJFj",
+      "name": "$250 / SOL",
+      "baseSymbol": "$250",
+      "dexName": "PumpSwap",
+      "firstSeenAt": "2026-12-27T16:14:14.330Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
+      "initialReserveUsd": 0,
+      "initialPriceUsd": 0.00003648107977,
+      "latestReserveUsd": 0,
+      "latestPriceUsd": 0.00003648107977,
+      "peakReserveUsd": 0,
+      "reserveChangePct": 0,
+      "priceChangePct": 0,
+      "observations": [
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 0,
+          "priceUsd": 0.00003648107977,
+          "volume24hUsd": 15053992.72,
+          "uniqueTraders24h": 2955,
+          "survivalScore": 30
+        }
+      ],
+      "trajectoryStatus": "Rugged (<$5K)"
+    },
+    "6ucaM6Ff45S44nDYRRwhWXLqjqNxbowmniX7BXmNzofx": {
+      "address": "6ucaM6Ff45S44nDYRRwhWXLqjqNxbowmniX7BXmNzofx",
+      "name": "OLANO / SOL",
+      "baseSymbol": "OLANO",
+      "dexName": "PumpSwap",
+      "firstSeenAt": "2026-12-27T16:14:14.330Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
+      "initialReserveUsd": 0.12,
+      "initialPriceUsd": 2.183976125e-9,
+      "latestReserveUsd": 0.12,
+      "latestPriceUsd": 2.183976125e-9,
+      "peakReserveUsd": 0.12,
+      "reserveChangePct": 0,
+      "priceChangePct": 0,
+      "observations": [
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 0.12,
+          "priceUsd": 2.183976125e-9,
+          "volume24hUsd": 14672860.73,
+          "uniqueTraders24h": 1995,
+          "survivalScore": 30
+        }
+      ],
+      "trajectoryStatus": "Rugged (<$5K)"
+    },
+    "B6kc6jobReDbvVn8w58J7Vr1biFmDWp6wHvPe2N5fz2Q": {
+      "address": "B6kc6jobReDbvVn8w58J7Vr1biFmDWp6wHvPe2N5fz2Q",
+      "name": "Hedwig / SOL",
+      "baseSymbol": "Hedwig",
+      "dexName": "PumpSwap",
+      "firstSeenAt": "2026-12-27T16:14:14.330Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
+      "initialReserveUsd": 59219.28,
+      "initialPriceUsd": 0.0006621624800237281,
+      "latestReserveUsd": 59219.28,
+      "latestPriceUsd": 0.0006621624800237281,
+      "peakReserveUsd": 59219.28,
+      "reserveChangePct": 0,
+      "priceChangePct": 0,
+      "observations": [
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 59219.28,
+          "priceUsd": 0.0006621624800237281,
+          "volume24hUsd": 2718238.01,
+          "uniqueTraders24h": 13284,
+          "survivalScore": 60
+        }
+      ],
+      "trajectoryStatus": "Holding"
+    },
+    "7HYeEa8BZoKKjSrUXFVMRcLTStfoVPEJHZBByqAJu1tg": {
+      "address": "7HYeEa8BZoKKjSrUXFVMRcLTStfoVPEJHZBByqAJu1tg",
+      "name": "1SOL / SOL",
+      "baseSymbol": "1SOL",
+      "dexName": "PumpSwap",
+      "firstSeenAt": "2026-12-27T16:14:14.330Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
+      "initialReserveUsd": 1715.06,
+      "initialPriceUsd": 0.0000015892468131964727,
+      "latestReserveUsd": 1715.06,
+      "latestPriceUsd": 0.0000015892468131964727,
+      "peakReserveUsd": 1715.06,
+      "reserveChangePct": 0,
+      "priceChangePct": 0,
+      "observations": [
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 1715.06,
+          "priceUsd": 0.0000015892468131964727,
+          "volume24hUsd": 1496426.18,
+          "uniqueTraders24h": 9028,
+          "survivalScore": 30
+        }
+      ],
+      "trajectoryStatus": "Rugged (<$5K)"
+    },
+    "2AQY8FQfVxeAJAT1fQkPGbBzqEDCjp9iVcgGxvfydvdL": {
+      "address": "2AQY8FQfVxeAJAT1fQkPGbBzqEDCjp9iVcgGxvfydvdL",
+      "name": "OpiumBird / SOL",
+      "baseSymbol": "OpiumBird",
+      "dexName": "PumpSwap",
+      "firstSeenAt": "2026-12-27T16:14:14.330Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
+      "initialReserveUsd": 98389.47,
+      "initialPriceUsd": 0.0010107719816228478,
+      "latestReserveUsd": 98389.47,
+      "latestPriceUsd": 0.0010107719816228478,
+      "peakReserveUsd": 98389.47,
+      "reserveChangePct": 0,
+      "priceChangePct": 0,
+      "observations": [
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 98389.47,
+          "priceUsd": 0.0010107719816228478,
+          "volume24hUsd": 533519.51,
+          "uniqueTraders24h": 2244,
+          "survivalScore": 60
+        }
+      ],
+      "trajectoryStatus": "Holding"
+    },
+    "372ipPQNciizt1d6kPAiAmUFNMng61wLM79nCMmTxydJ": {
+      "address": "372ipPQNciizt1d6kPAiAmUFNMng61wLM79nCMmTxydJ",
+      "name": "Happyfeet / SOL",
+      "baseSymbol": "Happyfeet",
+      "dexName": "PumpSwap",
+      "firstSeenAt": "2026-12-27T16:14:14.330Z",
+      "lastSeenAt": "2026-12-27T16:14:14.330Z",
+      "initialReserveUsd": 3832.63,
+      "initialPriceUsd": 0.00000457375217659348,
+      "latestReserveUsd": 3832.63,
+      "latestPriceUsd": 0.00000457375217659348,
+      "peakReserveUsd": 3832.63,
+      "reserveChangePct": 0,
+      "priceChangePct": 0,
+      "observations": [
+        {
+          "ts": "2026-12-27T16:14:14.330Z",
+          "reserveUsd": 3832.63,
+          "priceUsd": 0.00000457375217659348,
+          "volume24hUsd": 542928.42,
+          "uniqueTraders24h": 3181,
+          "survivalScore": 30
+        }
+      ],
+      "trajectoryStatus": "Rugged (<$5K)"
     }
   }
 }
